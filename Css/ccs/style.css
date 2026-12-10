@@ -153,3 +153,76 @@ th {
     }
 }
 
+
+/* Mejoras visuales del proyecto final */
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f1f5f9;
+}
+
+header {
+    background: linear-gradient(135deg, #0f172a, #2563eb);
+    padding: 35px 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.form-section,
+.list-section {
+    border-radius: 14px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+input:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+button {
+    background-color: #2563eb;
+    font-weight: 600;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+th {
+    background-color: #1e3a5f;
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+tbody tr:hover {
+    background-color: #dbeafe;
+}
+
+.stat-card {
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.2);
+}
+
+.stat-card:nth-child(2) {
+    background: linear-gradient(135deg, #059669, #047857);
+}
+
+.stat-card h3,
+.stat-card p {
+    color: white;
+}
+
+.delete-button {
+    background-color: #dc2626;
+}
+
+.delete-button:hover {
+    background-color: #b91c1c;
+}
+
+
